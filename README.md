@@ -1,8 +1,13 @@
 # Sistema Universal Time Tabling — UTT-ITIID
-
 > Sistema inteligente para la generación automática de horarios del programa ITIID (Ingeniería en Tecnologías de la Información e Innovación Digital), Universidad Politécnica de Victoria — Cuatrimestre 2026-3.
 
 ## Descripción
+Creadores:
+Carlos Gael Guerrero Salazar
+Josue Soriano Franco
+Efrain Abdiel Villanueva Balboa
+Hector Abad Contreraz Muñiz
+
 
 El sistema combina:
 - **OR-Tools CP-SAT** (motor exacto principal) con escenarios A/B/C y reprogramación mínima (apoyado por gemini)
