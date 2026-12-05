@@ -102,6 +102,29 @@ La app permite:
 | LLM Directo      | 34 duras    | 390 duras   | —               | <1 s      |
 | Manual Histórico | —           | 188 duras   | 5,620           | —         |
 
+
+## Pruebas de funcionalidad
+
+### 1. Pantalla inicial y configuración de escenario
+Carga de la plantilla Excel, selección de escenario (`C — Equilibrio`), motor (`CP-SAT (OR-Tools)`) y tiempo límite desde la barra lateral:
+
+![Pantalla inicial de UTT-ITIID](img/1.png)
+
+### 2. Ejecución de la optimización
+Inicio del motor CP-SAT desde la pestaña **Optimización y Horario**:
+
+![Ejecución de optimización con CP-SAT](img/2.png)
+
+### 3. Resultado factible y tabla de horarios
+Horario generado con **0 infracciones duras**, penalización blanda de **6,326** y código de colores por disponibilidad docente:
+
+![Resultados factibles y horario generado](img/3.png)
+
+### 4. Anonimización y exportación
+Pestaña **Privacidad y Exportación** para generar la vista anonimizada y descargar los horarios en Excel o PDF (4 vistas):
+
+![Pestaña de privacidad y exportación](img/4.png)
+
 ## Ética y privacidad
 
 - Todos los nombres de docentes, grupos y aulas se **anonimizan automáticamente** antes de enviarse a la API de LLM.
