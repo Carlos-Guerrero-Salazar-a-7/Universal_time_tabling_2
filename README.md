@@ -1,20 +1,15 @@
 # Sistema Universal Time Tabling — UTT-ITIID
+
 > Sistema inteligente para la generación automática de horarios del programa ITIID (Ingeniería en Tecnologías de la Información e Innovación Digital), Universidad Politécnica de Victoria — Cuatrimestre 2026-3.
 
 ## Descripción
-Creadores:
-Carlos Gael Guerrero Salazar
-Josue Soriano Franco
-Efrain Abdiel Villanueva Balboa
-Hector Abad Contreraz Muñiz
-
 
 El sistema combina:
-- **OR-Tools CP-SAT** (motor exacto principal) con escenarios A/B/C y reprogramación mínima (apoyado por gemini)
-- **Algoritmo Genético** (Seleccionables corridas por instancia, con reparación minima)(extraido de https://github.com/Baksonator/evolutionary-timetable-scheduling)
-- **MRV + Hill Climbing** (backtracking heurístico con reinicios aleatorios)(hecho con gemini)
-- **LLM (Gemini / Ollama)** para extracción de preferencias (R5) y explicación de conflictos
-- **Validador oficial** inmutable que actúa como árbitro (apoyado por gemini)
+- **OR-Tools CP-SAT** (motor exacto principal) con escenarios A/B/C y reprogramación mínima
+- **Algoritmo Genético** (Seleccionables corridas por instancia, con reparación minima)
+- **MRV + Hill Climbing** (backtracking heurístico con reinicios aleatorios)
+- **LLM (Gemini / Ollama)** para extracción de preferencias (R5) y explicación de conflictos (R6)
+- **Validador oficial** inmutable que actúa como árbitro
 
 ## Estructura de archivos
 
@@ -106,6 +101,29 @@ La app permite:
 | MRV+HC (R4)      | 0 duras     | duras       | —               | ~3 s      |
 | LLM Directo      | 34 duras    | 390 duras   | —               | <1 s      |
 | Manual Histórico | —           | 188 duras   | 5,620           | —         |
+
+
+## Pruebas de funcionalidad
+
+### 1. Pantalla inicial y configuración de escenario
+Carga de la plantilla Excel, selección de escenario (`C — Equilibrio`), motor (`CP-SAT (OR-Tools)`) y tiempo límite desde la barra lateral:
+
+![Pantalla inicial de UTT-ITIID](img/1.png)
+
+### 2. Ejecución de la optimización
+Inicio del motor CP-SAT desde la pestaña **Optimización y Horario**:
+
+![Ejecución de optimización con CP-SAT](img/2.png)
+
+### 3. Resultado factible y tabla de horarios
+Horario generado con **0 infracciones duras**, penalización blanda de **6,326** y código de colores por disponibilidad docente:
+
+![Resultados factibles y horario generado](img/3.png)
+
+### 4. Anonimización y exportación
+Pestaña **Privacidad y Exportación** para generar la vista anonimizada y descargar los horarios en Excel o PDF (4 vistas):
+
+![Pestaña de privacidad y exportación](img/4.png)
 
 ## Ética y privacidad
 
